@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-SELECT s.year, s.price, p.product_name
-FROM Sales s
-JOIN product P
+select p.product_name, s.year, s.price
+from Sales s
+INNER JOIN Product p
 ON s.product_id = p.product_id
